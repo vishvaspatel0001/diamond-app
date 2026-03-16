@@ -1,0 +1,2 @@
+# diamond-app
+delete account
